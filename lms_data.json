@@ -1,0 +1,1025 @@
+{
+  "users": {
+    "abhishek": {
+      "name": "Abhishek Verma",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "role": "student"
+    },
+    "anshuman": {
+      "name": "Anshuman Choudhary",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "role": "student"
+    },
+    "hitesh": {
+      "name": "Hitesh Aggarwal",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "role": "student"
+    },
+    "dhruvika": {
+      "name": "Dhruvika Tomar",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "role": "student"
+    },
+    "pragya": {
+      "name": "Pragya Joshi",
+      "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "role": "student"
+    },
+    "teacher1": {
+      "name": "Teacher 1",
+      "password": "cde383eee8ee7a4400adf7a15f716f179a2eb97646b37e089eb8d6d04e663416",
+      "role": "teacher"
+    },
+    "teacher2": {
+      "name": "Teacher 2",
+      "password": "cde383eee8ee7a4400adf7a15f716f179a2eb97646b37e089eb8d6d04e663416",
+      "role": "teacher"
+    },
+    "teacher3": {
+      "name": "Teacher 3",
+      "password": "cde383eee8ee7a4400adf7a15f716f179a2eb97646b37e089eb8d6d04e663416",
+      "role": "teacher"
+    },
+    "admin": {
+      "name": "Administrator",
+      "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "role": "admin"
+    }
+  },
+  "courses": {
+    "CS101": {
+      "name": "Computational Thinking and Programming",
+      "teacher": "teacher1",
+      "credits": 4,
+      "description": "Problem solving, algorithms and Python programming."
+    },
+    "MA101": {
+      "name": "Engineering Mathematics",
+      "teacher": "teacher2",
+      "credits": 4,
+      "description": "Calculus, matrices and differential equations."
+    },
+    "PH101": {
+      "name": "Engineering Physics",
+      "teacher": "teacher3",
+      "credits": 3,
+      "description": "Waves, optics and modern physics."
+    }
+  },
+  "enrollments": {
+    "abhishek": [
+      "CS101",
+      "MA101",
+      "PH101"
+    ],
+    "anshuman": [
+      "CS101",
+      "MA101",
+      "PH101"
+    ],
+    "hitesh": [
+      "CS101",
+      "MA101",
+      "PH101"
+    ],
+    "dhruvika": [
+      "CS101",
+      "MA101",
+      "PH101"
+    ],
+    "pragya": [
+      "CS101",
+      "MA101",
+      "PH101"
+    ]
+  },
+  "assignments": [
+    {
+      "course": "CS101",
+      "title": "Python Lab 1 - Loops",
+      "deadline": "2026-11-26",
+      "description": "Solve the 5 loop problems given in class."
+    },
+    {
+      "course": "CS101",
+      "title": "Mini Project Proposal",
+      "deadline": "2026-12-03",
+      "description": "Submit the synopsis of your collaborative project."
+    },
+    {
+      "course": "MA101",
+      "title": "Matrices Worksheet",
+      "deadline": "2026-11-29",
+      "description": "Complete Worksheet 2 (all questions)."
+    },
+    {
+      "course": "PH101",
+      "title": "Optics Numericals",
+      "deadline": "2026-11-21",
+      "description": "Unit 2 numerical problems."
+    }
+  ],
+  "marks": [
+    {
+      "student": "abhishek",
+      "course": "CS101",
+      "item": "Quiz 1",
+      "score": 18,
+      "max": 20
+    },
+    {
+      "student": "abhishek",
+      "course": "MA101",
+      "item": "Quiz 1",
+      "score": 16,
+      "max": 20
+    },
+    {
+      "student": "anshuman",
+      "course": "CS101",
+      "item": "Quiz 1",
+      "score": 16,
+      "max": 20
+    },
+    {
+      "student": "anshuman",
+      "course": "MA101",
+      "item": "Quiz 1",
+      "score": 14,
+      "max": 20
+    },
+    {
+      "student": "hitesh",
+      "course": "CS101",
+      "item": "Quiz 1",
+      "score": 19,
+      "max": 20
+    },
+    {
+      "student": "hitesh",
+      "course": "MA101",
+      "item": "Quiz 1",
+      "score": 17,
+      "max": 20
+    },
+    {
+      "student": "dhruvika",
+      "course": "CS101",
+      "item": "Quiz 1",
+      "score": 14,
+      "max": 20
+    },
+    {
+      "student": "dhruvika",
+      "course": "MA101",
+      "item": "Quiz 1",
+      "score": 12,
+      "max": 20
+    },
+    {
+      "student": "pragya",
+      "course": "CS101",
+      "item": "Quiz 1",
+      "score": 17,
+      "max": 20
+    },
+    {
+      "student": "pragya",
+      "course": "MA101",
+      "item": "Quiz 1",
+      "score": 15,
+      "max": 20
+    }
+  ],
+  "timetable": [
+    {
+      "course": "CS101",
+      "day": "Mon",
+      "start": "09:00",
+      "end": "10:00",
+      "room": "101"
+    },
+    {
+      "course": "CS101",
+      "day": "Wed",
+      "start": "09:00",
+      "end": "10:00",
+      "room": "101"
+    },
+    {
+      "course": "CS101",
+      "day": "Fri",
+      "start": "11:00",
+      "end": "13:00",
+      "room": "Lab 2"
+    },
+    {
+      "course": "MA101",
+      "day": "Mon",
+      "start": "10:00",
+      "end": "11:00",
+      "room": "102"
+    },
+    {
+      "course": "MA101",
+      "day": "Tue",
+      "start": "09:00",
+      "end": "10:00",
+      "room": "102"
+    },
+    {
+      "course": "MA101",
+      "day": "Thu",
+      "start": "09:00",
+      "end": "10:00",
+      "room": "102"
+    },
+    {
+      "course": "PH101",
+      "day": "Tue",
+      "start": "11:00",
+      "end": "12:00",
+      "room": "103"
+    },
+    {
+      "course": "PH101",
+      "day": "Thu",
+      "start": "11:00",
+      "end": "12:00",
+      "room": "103"
+    }
+  ],
+  "attendance": [
+    {
+      "date": "2026-11-20",
+      "course": "CS101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-20",
+      "course": "CS101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-20",
+      "course": "CS101",
+      "student": "hitesh",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-20",
+      "course": "CS101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-20",
+      "course": "CS101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-19",
+      "course": "MA101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-19",
+      "course": "MA101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-19",
+      "course": "MA101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-19",
+      "course": "MA101",
+      "student": "dhruvika",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-19",
+      "course": "MA101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-19",
+      "course": "PH101",
+      "student": "abhishek",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-19",
+      "course": "PH101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-19",
+      "course": "PH101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-19",
+      "course": "PH101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-19",
+      "course": "PH101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-18",
+      "course": "CS101",
+      "student": "abhishek",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-18",
+      "course": "CS101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-18",
+      "course": "CS101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-18",
+      "course": "CS101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-18",
+      "course": "CS101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-17",
+      "course": "MA101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-17",
+      "course": "MA101",
+      "student": "anshuman",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-17",
+      "course": "MA101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-17",
+      "course": "MA101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-17",
+      "course": "MA101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-17",
+      "course": "PH101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-17",
+      "course": "PH101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-17",
+      "course": "PH101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-17",
+      "course": "PH101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-17",
+      "course": "PH101",
+      "student": "pragya",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-16",
+      "course": "CS101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-16",
+      "course": "CS101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-16",
+      "course": "CS101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-16",
+      "course": "CS101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-16",
+      "course": "CS101",
+      "student": "pragya",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-16",
+      "course": "MA101",
+      "student": "abhishek",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-16",
+      "course": "MA101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-16",
+      "course": "MA101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-16",
+      "course": "MA101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-16",
+      "course": "MA101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-13",
+      "course": "CS101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-13",
+      "course": "CS101",
+      "student": "anshuman",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-13",
+      "course": "CS101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-13",
+      "course": "CS101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-13",
+      "course": "CS101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-12",
+      "course": "MA101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-12",
+      "course": "MA101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-12",
+      "course": "MA101",
+      "student": "hitesh",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-12",
+      "course": "MA101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-12",
+      "course": "MA101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-12",
+      "course": "PH101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-12",
+      "course": "PH101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-12",
+      "course": "PH101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-12",
+      "course": "PH101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-12",
+      "course": "PH101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-11",
+      "course": "CS101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-11",
+      "course": "CS101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-11",
+      "course": "CS101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-11",
+      "course": "CS101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-11",
+      "course": "CS101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-10",
+      "course": "MA101",
+      "student": "abhishek",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-10",
+      "course": "MA101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-10",
+      "course": "MA101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-10",
+      "course": "MA101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-10",
+      "course": "MA101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-10",
+      "course": "PH101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-10",
+      "course": "PH101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-10",
+      "course": "PH101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-10",
+      "course": "PH101",
+      "student": "dhruvika",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-10",
+      "course": "PH101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-09",
+      "course": "CS101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-09",
+      "course": "CS101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-09",
+      "course": "CS101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-09",
+      "course": "CS101",
+      "student": "dhruvika",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-09",
+      "course": "CS101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-09",
+      "course": "MA101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-09",
+      "course": "MA101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-09",
+      "course": "MA101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-09",
+      "course": "MA101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-09",
+      "course": "MA101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-06",
+      "course": "CS101",
+      "student": "abhishek",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-06",
+      "course": "CS101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-06",
+      "course": "CS101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-06",
+      "course": "CS101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-06",
+      "course": "CS101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-05",
+      "course": "MA101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-05",
+      "course": "MA101",
+      "student": "anshuman",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-05",
+      "course": "MA101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-05",
+      "course": "MA101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-05",
+      "course": "MA101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-05",
+      "course": "PH101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-05",
+      "course": "PH101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-05",
+      "course": "PH101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-05",
+      "course": "PH101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-05",
+      "course": "PH101",
+      "student": "pragya",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-04",
+      "course": "CS101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-04",
+      "course": "CS101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-04",
+      "course": "CS101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-04",
+      "course": "CS101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-04",
+      "course": "CS101",
+      "student": "pragya",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-03",
+      "course": "MA101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-03",
+      "course": "MA101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-03",
+      "course": "MA101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-03",
+      "course": "MA101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-03",
+      "course": "MA101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-03",
+      "course": "PH101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-03",
+      "course": "PH101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-03",
+      "course": "PH101",
+      "student": "hitesh",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-03",
+      "course": "PH101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-03",
+      "course": "PH101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-02",
+      "course": "CS101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-02",
+      "course": "CS101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-02",
+      "course": "CS101",
+      "student": "hitesh",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-02",
+      "course": "CS101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-02",
+      "course": "CS101",
+      "student": "pragya",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-02",
+      "course": "MA101",
+      "student": "abhishek",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-02",
+      "course": "MA101",
+      "student": "anshuman",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-02",
+      "course": "MA101",
+      "student": "hitesh",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-02",
+      "course": "MA101",
+      "student": "dhruvika",
+      "status": "P"
+    },
+    {
+      "date": "2026-11-02",
+      "course": "MA101",
+      "student": "pragya",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-24",
+      "course": "CS101",
+      "student": "abhishek",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-24",
+      "course": "CS101",
+      "student": "anshuman",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-24",
+      "course": "CS101",
+      "student": "hitesh",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-24",
+      "course": "CS101",
+      "student": "dhruvika",
+      "status": "A"
+    },
+    {
+      "date": "2026-11-24",
+      "course": "CS101",
+      "student": "pragya",
+      "status": "A"
+    }
+  ],
+  "submissions": [
+    {
+      "student": "abhishek",
+      "course": "MA101",
+      "title": "Matrices Worksheet",
+      "submitted_at": "2026-11-23 18:38",
+      "status": "Submitted"
+    }
+  ],
+  "activities": [
+    {
+      "user": "abhishek",
+      "message": "Marked Matrices Worksheet as submitted",
+      "time": "23 Nov, 06:38 PM"
+    },
+    {
+      "user": "abhishek",
+      "message": "Marked Matrices Worksheet as submitted",
+      "time": "23 Nov, 06:38 PM"
+    }
+  ]
+}
