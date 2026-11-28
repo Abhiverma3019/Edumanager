@@ -14,3 +14,11 @@ core.py - login, navigation and shared layout
 student.py - student pages
 teacher.py - teacher pages
 admin.py - admin management pages
+
+
+Team Members:
+Abhishek Verma
+Anshuman Choudhary
+Hitesh Aggarwal
+Dhruvika Tomar
+Pragya Joshi
